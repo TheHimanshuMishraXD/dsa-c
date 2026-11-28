@@ -9,6 +9,8 @@ class Employee{
           void getData(){
             cout<<"The value of a is"<<a<<endl;
             cout<<"the value of b is "<<b<<endl;
+            cout<<"the value of c is"<<c<<endl;
+            cout<<"the value of d is"<<c<<endl;
           }      
 }; 
 

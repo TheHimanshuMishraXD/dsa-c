@@ -27,7 +27,7 @@ void binary::ones(void)
         {
             s.at(i) == '1';
         }
-        else (s.at(i) == '1');
+        else
         {
             s.at(i) == '0';
         }

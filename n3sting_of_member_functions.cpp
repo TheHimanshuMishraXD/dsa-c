@@ -103,7 +103,7 @@ void binary::read(void)
         cin >> s;
     }
 
-void binary::chk_bin(void)
+void binary :: chk_bin(void)
     {
         for (int i = 0; i < s.length(); i++)
         {

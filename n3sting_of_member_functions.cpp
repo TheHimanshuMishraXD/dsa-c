@@ -113,8 +113,7 @@ void binary :: chk_bin(void)
                 cout << ("number is not a binary number") << endl;
             }
         }
-    }
-};
+    };
 
 void binary :: display(void){
     cout<<"here i am showing the binary number"<<endl;

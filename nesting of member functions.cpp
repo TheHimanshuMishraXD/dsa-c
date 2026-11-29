@@ -10,6 +10,8 @@ class binary{
             
     };
 
+void binary :: read(void){}
+
 
 
 int main()

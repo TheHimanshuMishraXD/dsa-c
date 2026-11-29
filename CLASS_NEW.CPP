@@ -4,6 +4,7 @@
                 // structure don't have any methods
                 // class = structures + more
                 // classess ---> can have methods and properties
+                //classess can make  members as private & few as public:
 
 
 #include<iostream>

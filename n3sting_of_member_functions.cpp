@@ -32,6 +32,7 @@ void binary :: chk_bin(void){
 int main()
 { binary b;
     b.read();
+    b.chk_bin()
     
     return 0;
 }

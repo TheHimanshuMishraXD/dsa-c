@@ -1,4 +1,5 @@
 // basically class is extension of structure
+//structure had limits
 
 
 #include<iostream>

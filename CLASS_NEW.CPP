@@ -1,5 +1,6 @@
 // basically class is extension of structure
-//structure had limits
+//structure had limits:
+                //  ---> members are public
 
 
 #include<iostream>

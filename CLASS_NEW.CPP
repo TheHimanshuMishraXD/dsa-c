@@ -3,6 +3,7 @@
                 //  ---> members are public
                 // structure don't have any methods
                 // class = structures + more
+                // classess can have methods and properties
 
 
 #include<iostream>

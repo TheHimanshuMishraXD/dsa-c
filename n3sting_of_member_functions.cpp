@@ -164,9 +164,28 @@ void binary :: count_ones(void){
     
 }
 
+void binary :: count_zeros(void){
+    int count;
+    for (size_t i = 0; i < s.length(); i++)
+    {
+        if (s.at(i) == '0'){
+            count++;
+        }
+    }
+    cout<<"here is the count of 0's"<<count<<endl;
+    
+}
+
 
 int main()
-{
+{ binary b;
+    b.read();
+    b.chk_bin();
+    b.display();
+    b.ones();
+    b.twos();
+    b.count_ones();
+    b.count_zeros();
 
     return 0;
 }

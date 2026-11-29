@@ -88,7 +88,7 @@ class binary
 {
     string s;
 
-public:{
+    public:{
     void read(void);
     void chk_bin(void);
     void display(void);

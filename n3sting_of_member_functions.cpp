@@ -10,7 +10,7 @@ public:
     void read(void);
     void chk_bin(void);
     void ones(void);
-    void display(void)
+    void display(void);
 };
 
 void binary::read(void)

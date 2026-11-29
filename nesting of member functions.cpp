@@ -11,7 +11,7 @@ class binary{
     };
 
 void binary :: read(void){
-    cout<<"enter a binary number"
+    cout<<"enter a binary number:<<endl";
 }
 
 

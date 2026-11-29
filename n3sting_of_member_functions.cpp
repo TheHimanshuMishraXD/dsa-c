@@ -35,6 +35,7 @@ void binary::ones(void)
 };
 
 void binary ::display(void){
+    cout<<s.at(i)
 
 }
 

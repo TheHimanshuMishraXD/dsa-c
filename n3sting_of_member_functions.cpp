@@ -151,6 +151,17 @@ void binary :: twos(void){
     
 }
 
+void binary :: count_ones(void){
+    int count;
+    for (size_t i = 0; i < s.length(); i++)
+    {
+        if (s.at(i) == '1'){
+            count++;
+        }
+    }
+    
+}
+
 
 int main()
 {

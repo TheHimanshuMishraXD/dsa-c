@@ -6,7 +6,7 @@
                 // classess ---> can have methods and properties
                 //classess can make  members as private & few as public:
                 // structures in c++ are typedef
-                //you can declare objects right after class declaration
+                //you can declare objects along with  class declaration
 
 
 #include<iostream>

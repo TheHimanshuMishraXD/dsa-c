@@ -1,7 +1,8 @@
 // basically class is extension of structure
 //structure had limits:
                 //  ---> members are public
-                // structure don't have any methoda
+                // structure don't have any methods
+                // class = structures + more
 
 
 #include<iostream>

@@ -18,7 +18,7 @@ void binary :: read(void){
 void binary :: chk_bin(void){
     for (int i = 0; i < s.length(); i++)
     {
-        if (s.at(i)!=0 && s.at(i)!=1){
+        if (s.at(i)!='0' && s.at(i)!='1'){
             cout<<"incorrect numbers"<<endl;
             exit(0);
         }

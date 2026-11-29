@@ -22,7 +22,7 @@
 // // void binary::ones(void)
 
 // // {
-// //     chk_bin(); 
+// //     chk_bin();
 // //     for (int i = 0; i < s.length(); i++)
 // //     {
 // //         if (s.at(i) == '0')
@@ -69,8 +69,6 @@
 // //     return 0;
 // // }
 
-
-
 // ask: Binary Number Operations System
 // Difficulty: Medium
 // Ek binary class create karni hai.
@@ -84,39 +82,42 @@
 // 6. count_ones() – Total set bits count karna.
 // 7. count_zeros() – Total zero bits count karna.
 
-
-#include<iostream>
+#include <iostream>
 using namespace std;
-class binary{
+class binary
+{
     string s;
 
-    public:
-           void read(void);
-           void chk_bin(void);
-           void display(void);
-           void ones(void);
-           void twos(void);
-           void count_ones(void);
-           void count_zeros(void);
+public:
+    void read(void);
+    void chk_bin(void);
+    void display(void);
+    void ones(void);
+    void twos(void);
+    void count_ones(void);
+    void count_zeros(void);
 
-
-void binary :: read(void){
-    cout<<"enter the number what you want:"<<endl;
-    cin>>s;
-}
-
-void binary :: chk_bin(void){
-    for (int i = 0; i < s.length(); i++)
+void binary::read(void)
     {
-        if (s.at(i) != '0' && s.at(i) != '1'){
-            cout<<("number is not a binary number")
+        cout << "enter the number what you want:" << endl;
+        cin >> s;
+    }
+
+void binary::chk_bin(void)
+    {
+        for (int i = 0; i < s.length(); i++)
+        {
+            if (s.at(i) != '0' && s.at(i) != '1')
+            {
+                cout << ("number is not a binary number") << endl;
+            }
         }
     }
-    
-}
-}
+};
+
+void binary :: display(void)
 int main()
 {
-    
+
     return 0;
 }

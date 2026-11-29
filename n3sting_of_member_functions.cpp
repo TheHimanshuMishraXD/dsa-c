@@ -83,6 +83,7 @@
 // 7. count_zeros() – Total zero bits count karna.
 
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 class binary
 {
@@ -137,7 +138,7 @@ void binary :: ones(void){
     
 }
 void binary :: twos(void){
-    for ( i = s.length()-1; i >= 0; i--)
+    for (int i = s.length()-1; i >= 0; i--)
     {
         if (s.at(i) == '1'){
             s.at(i) = '0';

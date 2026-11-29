@@ -137,7 +137,7 @@ void binary :: ones(void){
     
 }
 void binary :: twos(void){
-    for (size_t i = s.length()-1; i >= 0; i--)
+    for ( i = s.length()-1; i >= 0; i--)
     {
         if (s.at(i) == '1'){
             s.at(i) = '0';

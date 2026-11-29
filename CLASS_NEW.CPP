@@ -1,3 +1,6 @@
+// basically class is extension of structure
+
+
 #include<iostream>
 using namespace std;
 class Employee{

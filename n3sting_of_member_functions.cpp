@@ -89,7 +89,7 @@ class binary
 {
     string s;
 
-    public:
+public:
     void read(void);
     void chk_bin(void);
     void display(void);
@@ -100,86 +100,92 @@ class binary
 };
 
 void binary::read(void)
-    {
-        cout << "enter the number what you want:" << endl;
-        cin >> s;
-    }
-
-void binary :: chk_bin(void)
-    {
-        for (int i = 0; i < s.length(); i++)
-        {
-            if (s.at(i) != '0' && s.at(i) != '1')
-            {
-                cout << ("number is not a binary number") << endl;
-            }
-        }
-    };
-
-void binary :: display(void){
-    cout<<"here i am showing the binary number"<<endl;
-    for (size_t i = 0; i < s.length(); i++)
-    {
-        cout<<s.at(i)<<endl;
-    }
-    
+{
+    cout << "enter the number what you want:" << endl;
+    cin >> s;
 }
 
-void binary :: ones(void){
+void binary::chk_bin(void)
+{
+    for (int i = 0; i < s.length(); i++)
+    {
+        if (s.at(i) != '0' && s.at(i) != '1')
+        {
+            cout << "number is not a binary number" << endl;
+            exit(0);
+        }
+    }
+};
+
+void binary::display(void)
+{
+    cout << "here i am showing the binary number" << endl;
     for (size_t i = 0; i < s.length(); i++)
     {
-        if (s.at(i) == '0'){
+        cout << s.at(i) << endl;
+    }
+}
+
+void binary::ones(void)
+{
+    for (size_t i = 0; i < s.length(); i++)
+    {
+        if (s.at(i) == '0')
+        {
             s.at(i) = '1';
         }
-        else {
+        else
+        {
             s.at(i) = '0';
         }
     }
-    
 }
-void binary :: twos(void){
-    for (int i = s.length()-1; i >= 0; i--)
+void binary::twos(void)
+{
+    for (int i = s.length() - 1; i >= 0; i--)
     {
-        if (s.at(i) == '1'){
+        if (s.at(i) == '1')
+        {
             s.at(i) = '0';
-
         }
-        else{
+        else
+        {
             s.at(i) = '1';
             break;
         }
     }
-    
 }
 
-void binary :: count_ones(void){
+void binary::count_ones(void)
+{
     int count = 0;
     for (size_t i = 0; i < s.length(); i++)
     {
-        if (s.at(i) == '1'){
+        if (s.at(i) == '1')
+        {
             count++;
         }
     }
 
-    cout<<"total numbers of count"<<count<<endl;
-    
+    cout << "total numbers of count" << count << endl;
 }
 
-void binary :: count_zeros(void){
-    int count=0;
+void binary::count_zeros(void)
+{
+    int count = 0;
     for (size_t i = 0; i < s.length(); i++)
     {
-        if (s.at(i) == '0'){
+        if (s.at(i) == '0')
+        {
             count++;
         }
     }
-    cout<<"here is the count of 0's"<<count<<endl;
-    
+    cout << "here is the count of 0's" << count << endl;
 }
 
-
 int main()
-{ binary b;
+{
+    binary b;
     b.read();
     b.chk_bin();
     b.display();

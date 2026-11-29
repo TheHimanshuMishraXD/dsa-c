@@ -88,7 +88,7 @@ class binary
 {
     string s;
 
-public:
+public:{
     void read(void);
     void chk_bin(void);
     void display(void);
@@ -96,6 +96,7 @@ public:
     void twos(void);
     void count_ones(void);
     void count_zeros(void);
+};
 
 void binary::read(void)
     {

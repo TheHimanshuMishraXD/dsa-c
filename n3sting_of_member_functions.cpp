@@ -130,7 +130,7 @@ void binary :: ones(void){
         if (s.at(i) == '0'){
             s.at(i) = '1';
         }
-        if (s.at(i) == '1'){
+        else {
             s.at(i) = '0';
         }
     }

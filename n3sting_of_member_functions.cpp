@@ -84,3 +84,39 @@
 // 6. count_ones() – Total set bits count karna.
 // 7. count_zeros() – Total zero bits count karna.
 
+
+#include<iostream>
+using namespace std;
+class binary{
+    string s;
+
+    public:
+           void read(void);
+           void chk_bin(void);
+           void display(void);
+           void ones(void);
+           void twos(void);
+           void count_ones(void);
+           void count_zeros(void);
+
+
+void binary :: read(void){
+    cout<<"enter the number what you want:"<<endl;
+    cin>>s;
+}
+
+void binary :: chk_bin(void){
+    for (int i = 0; i < s.length(); i++)
+    {
+        if (s.at(i) != '0' && s.at(i) != '1'){
+            cout<<("number is not a binary number")
+        }
+    }
+    
+}
+}
+int main()
+{
+    
+    return 0;
+}

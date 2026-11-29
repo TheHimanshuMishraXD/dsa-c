@@ -20,7 +20,9 @@ void binary::read(void)
 }
 
 void binary::ones(void)
+
 {
+    chk_bin(); 
     for (int i = 0; i < s.length(); i++)
     {
         if (s.at(i) == '0')
@@ -59,7 +61,7 @@ int main()
 {
     binary b;
     b.read();
-    b.chk_bin();
+    //b.chk_bin();
     b.display();
     b.ones();
     b.display();

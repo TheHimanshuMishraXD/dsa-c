@@ -29,7 +29,7 @@ void binary::ones(void)
         }
         else
         {
-            s.at(i) == '0';
+            s.at(i) = '0';
         }
     }
 };

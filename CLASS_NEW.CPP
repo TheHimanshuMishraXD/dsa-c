@@ -5,7 +5,7 @@
                 // class = structures + more
                 // classess ---> can have methods and properties
                 //classess can make  members as private & few as public:
-                // structures in c++
+                // structures in c++ are typedef
 
 
 #include<iostream>

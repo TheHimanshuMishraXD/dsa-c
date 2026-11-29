@@ -35,7 +35,7 @@ void binary::ones(void)
 };
 
 void binary ::display(void){
-    cout<<'displaying your binary num'<<endl;
+    cout<<"displaying your binary num"<<endl;
     for (size_t i = 0; i < s.length(); i++)
     {
             cout<<s.at(i)<<endl;

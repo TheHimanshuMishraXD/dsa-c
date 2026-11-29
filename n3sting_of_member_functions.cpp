@@ -35,7 +35,13 @@ void binary::ones(void)
 };
 
 void binary ::display(void){
-    cout<<s.at(i)<<endl;
+    cout<<'displaying your binary num'<<endl;
+    for (size_t i = 0; i < s.length(); i++)
+    {
+            cout<<s.at(i)<<endl;
+
+    }
+    
 
 }
 
@@ -56,6 +62,10 @@ int main()
     binary b;
     b.read();
     b.chk_bin();
+    b.display();
+    b.ones();
+    b.display();
+
 
     return 0;
 }

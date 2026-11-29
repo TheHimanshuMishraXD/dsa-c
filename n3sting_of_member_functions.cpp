@@ -159,6 +159,8 @@ void binary :: count_ones(void){
             count++;
         }
     }
+
+    cout<<"total numbers of count"<<count<<endl;
     
 }
 

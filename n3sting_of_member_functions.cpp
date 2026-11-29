@@ -115,7 +115,22 @@ void binary::chk_bin(void)
     }
 };
 
-void binary :: display(void)
+void binary :: display(void){
+    cout<<"here i am showing the binary number"<<endl;
+    for (size_t i = 0; i < s.length(); i++)
+    {
+        cout<<s.at(i)<<endl;
+    }
+    
+}
+
+void binary :: ones(void){
+    for (size_t i = 0; i < s.length(); i++)
+    {
+        /* code */
+    }
+    
+}
 int main()
 {
 

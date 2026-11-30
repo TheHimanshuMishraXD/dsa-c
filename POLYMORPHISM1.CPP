@@ -39,14 +39,14 @@ void calculatearea(float pi,int r){
     int cl;
     pi = 3.14;
     cl = pi * (r*r);
-     cout<<"here is the area of circle:"<<cl<<endl;
+     cout<<"here is the area of circle:\n"<<cl<<endl;
     
 }
 
 void calculatearea(int l , int b){
     int lb;
     lb = (l*b);
-    cout<<"here is the rectangle of area:"<<lb<<endl;
+    cout<<"here is the rectangle of area:\n"<<lb<<endl;
 }
 
 

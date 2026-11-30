@@ -17,6 +17,8 @@ void display(int var1,float var2){
 
 int main()
 {
+    int a=5;
+    float b=8.5;
     
     return 0;
 }

@@ -1,27 +1,32 @@
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-void display(int var){
-    cout<<"integer number"<<var<<endl;
-}
+// void display(int var){
+//     cout<<"integer number"<<var<<endl;
+// }
 
-void display(float var){
-    cout<<"floated number"<<var<<endl;
-}
+// void display(float var){
+//     cout<<"floated number"<<var<<endl;
+// }
 
-void display(int var1,float var2){
-    cout<<"here is the integer value"<<var1<<endl;
-    cout<<"here is the floated value"<<var2<<endl;
-}
+// void display(int var1,float var2){
+//     cout<<"here is the integer value"<<var1<<endl;
+//     cout<<"here is the floated value"<<var2<<endl;
+// }
+
+// void calculatearea(pie,r2){
+//     return pi * r *r;
+
+// }
 
 
 
-int main()
-{
-    int a=5;
-    float b=8.5;
-    display(a);
-    display(b);
-    display(a,b);
-    return 0;
-}
+// int main()
+// {
+//     int a=5;
+//     float b=8.5;
+//     display(a);
+//     display(b);
+//     display(a,b);
+//     return 0;
+// }

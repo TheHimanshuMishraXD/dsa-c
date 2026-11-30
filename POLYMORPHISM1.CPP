@@ -90,9 +90,16 @@ class human : public animal{
            cout<<"the human is speaking "<<endl;
     }
 
-}
+};
+
 int main()
 {
+    animal a1;
+    dog d1;
+    human h1;
+    a1.sound();
+    d1.sound();
+    h1.sound();
     
     return 0;
 }

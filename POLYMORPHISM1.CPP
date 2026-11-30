@@ -36,11 +36,15 @@
 #include<iostream>
 using namespace std;
 void calculatearea(float pi=3.14,int r){
-     cout<<"here is the area of circle"<<calculatearea<<endl;
+    int cl
+    cl = pi * (r*r);
+     cout<<"here is the area of circle"<<cl<<endl;
     
 }
 
-void calculatearea(int l , int b)
+void calculatearea(int l , int b){
+    cout<<"here is the rectangle of area"<<
+}
 
 
 int main()

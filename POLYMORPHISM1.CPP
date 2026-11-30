@@ -43,6 +43,8 @@ void calculatearea(float pi=3.14,int r){
 }
 
 void calculatearea(int l , int b){
+    int lb;
+    lb = (l*b);
     cout<<"here is the rectangle of area"<<
 }
 

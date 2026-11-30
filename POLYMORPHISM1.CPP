@@ -36,7 +36,7 @@
 #include<iostream>
 using namespace std;
 void calculatearea(float pi=3.14,int r){
-    int cl
+    int cl;
     cl = pi * (r*r);
      cout<<"here is the area of circle"<<cl<<endl;
     

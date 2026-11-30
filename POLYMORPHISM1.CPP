@@ -67,3 +67,32 @@
 
 // -> a civil engg in company is devloping a software to calculate the vloume of diff geometric object used in construction
 // the apllication should the volume of cube , cylinder , and  rectangular storage tank wap to calculate the volume of above object also create a class volume calulator and overload the function volume to czlulate the volume of object 
+
+#include<iostream>
+using namespace std;
+class animal {
+    public:
+           void sound(){
+            cout<<"the animal makes sound"<<endl;
+           }
+};
+
+class dog : public animal{
+    public:
+           void sound(){
+            cout<<"the dog is barking "<<endl;
+           }
+};
+
+class human : public animal{
+    public : 
+           void sound{
+           cout<<"the human is speaking "<<endl;
+    }
+
+}
+int main()
+{
+    
+    return 0;
+}

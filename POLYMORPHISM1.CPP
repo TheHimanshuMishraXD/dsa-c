@@ -86,7 +86,7 @@ class dog : public animal{
 
 class human : public animal{
     public : 
-           void sound{
+           void sound(){
            cout<<"the human is speaking "<<endl;
     }
 

@@ -30,3 +30,19 @@
 //     display(a,b);
 //     return 0;
 // }
+
+
+
+#include<iostream>
+using namespace std;
+void calculatearea(float pi=3.14,int r){
+     cout<<"here is the area of circle"<<calculatearea<<endl;
+    
+}
+
+
+int main()
+{
+    
+    return 0;
+}

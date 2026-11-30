@@ -55,7 +55,7 @@ int main()
     int r=(6);
     int l = (9);
     int b = (8);
-    calculatearea(r);
+    //calculatearea(r);
     calculatearea(l,b);
     
     return 0;

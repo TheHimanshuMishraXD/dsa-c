@@ -10,6 +10,7 @@ void display(float var){
 
 void display(int var1,float var2){
     cout<<"here is the integer value"<<var1<<endl;
+    cout<<"here is the floated value"<<var2<<endl;
 }
 
 

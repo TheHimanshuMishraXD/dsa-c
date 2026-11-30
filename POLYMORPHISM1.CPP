@@ -55,8 +55,9 @@ int main()
     int r=(6);
     int l = (9);
     int b = (8);
+    float pi = 3.14;
     //calculatearea(r);
-    calculatearea(pi,r)
+    calculatearea(pi,r);
     calculatearea(l,b);
     
     return 0;

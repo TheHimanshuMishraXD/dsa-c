@@ -39,7 +39,7 @@ void calculatearea(float pi,int r){
     int cl;
     pi = 3.14;
     cl = pi * (r*r);
-     cout<<"here is the area of circle"<<cl<<endl;
+     cout<<"here is the area of circle:"<<cl<<endl;
     
 }
 

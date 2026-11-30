@@ -4,6 +4,14 @@ void display(int var){
     cout<<"integer number"<<var<<endl;
 }
 
+void display(float var){
+    cout<<"floated number"<<var<<endl;
+}
+
+void display(int var1,float var2){
+    cout<<"here is the integer value"<<var1<<endl;
+}
+
 
 
 int main()

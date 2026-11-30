@@ -19,6 +19,8 @@ int main()
 {
     int a=5;
     float b=8.5;
-    
+    display(a);
+    display(b);
+    display(a,b);
     return 0;
 }

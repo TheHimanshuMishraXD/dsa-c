@@ -40,6 +40,8 @@ void calculatearea(float pi=3.14,int r){
     
 }
 
+void calculatearea(int l , int b)
+
 
 int main()
 {

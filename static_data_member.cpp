@@ -5,6 +5,7 @@ class Employee{
     int count;
     public:
            void setdata(void){
+            cout<<"enter the id of employee:\n";
             cin>>id;
            }
            void getdata(void){

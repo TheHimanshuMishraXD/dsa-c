@@ -15,6 +15,9 @@ class Employee{
 
 int main()
 {
+    Employee HIM;
+
+    HIM.setdata();
     
     return 0;
 }

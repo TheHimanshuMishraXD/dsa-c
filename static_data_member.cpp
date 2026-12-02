@@ -9,16 +9,20 @@ class Employee{
             cin>>id;
            }
            void getdata(void){
-            cout<<id<<endl;
+            cout<<"the id of employee is: "<<id<<endl;
            }
 };
 
 
 int main()
 {
-    Employee HIM;
+    Employee HIM,HARSH,ROHAN;
 
     HIM.setdata();
-    
+    HIM.getdata();
+    HARSH.setdata();
+    HARSH.getdata();
+    ROHAN.setdata();
+    ROHAN.getdata();
     return 0;
 }

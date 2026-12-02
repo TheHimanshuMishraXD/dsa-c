@@ -7,12 +7,14 @@ class Employee{
            void setdata(void){
             cout<<"enter the id of employee:\n";
             cin>>id;
+            count++;
            }
            void getdata(void){
-            cout<<"the id of employee is: "<<id<<endl;
+            cout<<"the id of employee is: "<<id<<"and this is employee number count: "<<count<<endl;
            }
 };
 
+int Employee::count;//default value is 0
 
 int main()
 {

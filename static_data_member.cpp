@@ -14,7 +14,7 @@ class Employee{
            }
 };
 
-int Employee::count;//default value is 0
+int Employee::count;//default value is 0 and it is shared by all objects of employee class
 
 int main()
 {

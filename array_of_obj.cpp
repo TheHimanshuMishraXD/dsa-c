@@ -22,7 +22,11 @@ int main()
     //     Employee himanshu,harsh,rohan;
     //     himanshu.setid();
     //     himanshu.getid();
-
+        Employee fb[4];
+        for(int i = 0;i<4;i++){
+            fb[i].setid();
+            fb[i].getid();
+        }
 
     return 0;
 }

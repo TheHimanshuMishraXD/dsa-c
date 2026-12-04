@@ -68,7 +68,7 @@
 
 #include<iostream>
 using namespace std;
-class distance{
+class distancee{
     int feet;
     int inches;
     public:
@@ -95,6 +95,7 @@ distance adddistance(distance o2, distance o3){
 
 int main()
 {
+    distance d1,d2,sum;
     
     return 0;
 }

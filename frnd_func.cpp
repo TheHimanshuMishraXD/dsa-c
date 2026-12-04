@@ -19,7 +19,8 @@ int main()
     complex c1, c2;
     c1.setnumber(1,5);
     c2.setnumber(5,6);
-    
+    c1.printnumber();
+    c2.printnumber();
     
     return 0;
 }

@@ -72,7 +72,13 @@ class disrance{
     int feet;
     int inches;
     public:
-           
+           void setdistance(int f, int i){
+            feet  = f;
+            inches = i;
+           }
+           void display(){
+            cout<<"your distance is"<<feet<<"feet"
+           }
 }
 
 

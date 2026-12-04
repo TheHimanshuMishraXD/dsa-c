@@ -10,6 +10,8 @@ class complex{
             a = n1;
             b = n2;
            }
+
+           //below lines means that sumcomplex function is allowed to access  and allowed to do anything with my  private oarts of the code
            friend complex sumcomplex(complex o1 , complex o2);
            void printnumber(){
             cout<<"your number is "<<a<< " + "<<b<<"i"<<endl;

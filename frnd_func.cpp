@@ -28,6 +28,8 @@ int main()
     c2.setnumber(5,6);
     c1.printnumber();
     c2.printnumber();
+
+    sum = sumcomplex(c1,c2);
     
     return 0;
 }

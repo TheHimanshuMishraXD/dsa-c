@@ -84,7 +84,7 @@ class distance{
 
 distance adddistance(distance o2, distance o3){
     distance o4;
-    cout
+    o4.setdiistance(o2.feet + o3.feet , o2.inches + o3.inches);
 
 }
 

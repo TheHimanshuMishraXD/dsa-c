@@ -1,3 +1,6 @@
+// A friend function is a function that is not a member of a class
+//  but is allowed to access the private and protected members of that class.
+
 #include<iostream>
 using namespace std;
 class complex{

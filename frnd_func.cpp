@@ -1,42 +1,42 @@
 // A friend function is a function that is not a member of a class
 //  but is allowed to access the private and protected members of that class.
 
-#include<iostream>
-using namespace std;
-class complex{
-    int a,b;
-    public:
-           void setnumber(int n1 , int n2){
-            a = n1;
-            b = n2;
-           }
+// #include<iostream>
+// using namespace std;
+// class complex{
+//     int a,b;
+//     public:
+//            void setnumber(int n1 , int n2){
+//             a = n1;
+//             b = n2;
+//            }
 
-           //below lines means that sumcomplex function is allowed to access  and allowed to do anything with my  private oarts of the code
-           friend complex sumcomplex(complex o1 , complex o2);
-           void printnumber(){
-            cout<<"your number is "<<a<< " + "<<b<<"i"<<endl;
-           }
-};
+//            //below lines means that sumcomplex function is allowed to access  and allowed to do anything with my  private oarts of the code
+//            friend complex sumcomplex(complex o1 , complex o2);
+//            void printnumber(){
+//             cout<<"your number is "<<a<< " + "<<b<<"i"<<endl;
+//            }
+// };
 
 
-complex sumcomplex(complex o1 , complex o2){
-    complex o3;
-    o3.setnumber(o1.a + o2.a , o1.b + o2.b);
-    return o3;
-}
-int main()
-{ 
-    complex c1, c2,sum ;
-    c1.setnumber(1,5);
-    c2.setnumber(5,6);
-    c1.printnumber();
-    c2.printnumber();
+// complex sumcomplex(complex o1 , complex o2){
+//     complex o3;
+//     o3.setnumber(o1.a + o2.a , o1.b + o2.b);
+//     return o3;
+// }
+// int main()
+// { 
+//     complex c1, c2,sum ;
+//     c1.setnumber(1,5);
+//     c2.setnumber(5,6);
+//     c1.printnumber();
+//     c2.printnumber();
 
-    sum = sumcomplex(c1,c2);
-    sum.printnumber(); 
+//     sum = sumcomplex(c1,c2);
+//     sum.printnumber(); 
     
-    return 0;
-}
+//     return 0;
+// }
 
 
 //properties of friend function
@@ -65,3 +65,20 @@ int main()
 // 4. Friend function should accept two Distance objects.
 // 5. Add their feet and inches separately.
 // 6. Return the result as a new object
+
+#include<iostream>
+using namespace std;
+class disrance{
+    int feet;
+    int inches;
+    public:
+           
+}
+
+
+
+int main()
+{
+    
+    return 0;
+}

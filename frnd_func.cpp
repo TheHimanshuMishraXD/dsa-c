@@ -10,6 +10,9 @@ class complex{
             a = n1;
             b = n2;
            }
+           void printnumber(){
+            cout<<"your number is "<<a<< " + "<<b<<"i"<<endl;
+           }
 }
 int main()
 {

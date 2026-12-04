@@ -68,7 +68,7 @@
 
 #include<iostream>
 using namespace std;
-class disrance{
+class distance{
     int feet;
     int inches;
     public:

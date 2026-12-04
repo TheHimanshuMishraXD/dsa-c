@@ -72,7 +72,7 @@ class distance{
     int feet;
     int inches;
     public:
-           void setdistance(int f, int i){
+           void setdiistance(int f, int i){
             feet  = f;
             inches = i;
            }
@@ -80,6 +80,13 @@ class distance{
             cout<<"your distance is"<<feet<<"feet"<<inches<<"inches"<<endl;
            }
 };
+
+
+distance adddistance(distance o2, distance o3){
+    distance o4;
+    cout
+
+}
 
 
 

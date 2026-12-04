@@ -23,13 +23,14 @@ complex sumcomplex(complex o1 , complex 02){
 }
 int main()
 { 
-    complex c1, c2;
+    complex c1, c2,sum;
     c1.setnumber(1,5);
     c2.setnumber(5,6);
     c1.printnumber();
     c2.printnumber();
 
     sum = sumcomplex(c1,c2);
+    sum.printnumber(); 
     
     return 0;
 }

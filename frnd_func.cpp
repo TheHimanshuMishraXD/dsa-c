@@ -14,6 +14,12 @@ class complex{
             cout<<"your number is "<<a<< " + "<<b<<"i"<<endl;
            }
 };
+
+
+complex sumcomplex(complex o1 , complex 02){
+    complex o3;
+    o3.setnumber(o1.a + o2.a) , (o1.b+o2.b);
+}
 int main()
 { 
     complex c1, c2;

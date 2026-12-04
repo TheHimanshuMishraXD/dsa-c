@@ -96,7 +96,10 @@ distancee adddistance(distancee o2, distancee o3){
 
 int main()
 {
-    distance d1,d2,sum;
+    distancee d1,d2,sum;
+    d1.setdiistance(5,6);
+    d2.setdiistance(9,8);
+    d1.display();
     
     return 0;
 }

@@ -76,6 +76,7 @@ class distancee{
             feet  = f;
             inches = i;
            }
+           friend distancee adddistance(distancee o2 , distancee o3);
            void display(){
             cout<<"your distance is"<<feet<<"feet"<<inches<<"inches"<<endl;
            }

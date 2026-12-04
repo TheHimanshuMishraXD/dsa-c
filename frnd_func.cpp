@@ -79,7 +79,9 @@ class disrance{
            void display(){
             cout<<"your distance is"<<feet<<"feet"<<inches<<"inches"<<endl;
            }
-}
+};
+
+
 
 
 

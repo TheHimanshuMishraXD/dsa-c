@@ -43,3 +43,4 @@ int main()
 // 1. not in the scope of class
 //2.since it is not in the scope of the class , it cannot be called from  the object of that class  c1.sumcomplex() is invalid
 //3. can be invoked without the help of any object
+//4. usually contains the objects as arguments

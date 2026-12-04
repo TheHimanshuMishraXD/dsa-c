@@ -82,8 +82,8 @@ class distancee{
 };
 
 
-distance adddistance(distance o2, distance o3){
-    distance o4;
+distancee adddistance(distancee o2, distancee o3){
+    distancee o4;
     o4.setdiistance(o2.feet + o3.feet , o2.inches + o3.inches);
     return o4;
 

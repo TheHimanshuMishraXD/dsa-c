@@ -46,3 +46,22 @@ int main()
 //4. usually contains the objects as arguments
 //5. can be declared inside public or private section of the class
 //6. it cannot access the members directly by their names and need object_name.member to access any member.
+
+
+
+
+
+
+
+Task 1: Add Two Distance Objects
+
+Create a class Distance with two private data members:
+- feet
+- inches
+Requirements:
+1. Create a setDistance() member function.
+2. Create a display() member function.
+3. Declare a friend function addDistance().
+4. Friend function should accept two Distance objects.
+5. Add their feet and inches separately.
+6. Return the resul

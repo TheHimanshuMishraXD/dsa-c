@@ -101,6 +101,8 @@ int main()
     d2.setdiistance(9,8);
     d1.display();
     d2.display();
+    sum = adddistance(d1,d2);
+    sum.display();
     
     return 0;
 }

@@ -41,3 +41,4 @@ int main()
 
 //properties of friend function
 // 1. not in the scope of class
+//2.since it is not in the scope of the class , it cannot be called from  the object of that class  c1.sumcomplex() is invalid

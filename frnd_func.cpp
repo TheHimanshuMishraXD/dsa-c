@@ -45,3 +45,4 @@ int main()
 //3. can be invoked without the help of any object
 //4. usually contains the objects as arguments
 //5. can be declared inside public or private section of the class
+//6. it cannot access the members directly by their names and need object_name.member to access any member.

@@ -53,15 +53,15 @@ int main()
 
 
 
-Task 1: Add Two Distance Objects
+// Task 1: Add Two Distance Objects
 
-Create a class Distance with two private data members:
-- feet
-- inches
-Requirements:
-1. Create a setDistance() member function.
-2. Create a display() member function.
-3. Declare a friend function addDistance().
-4. Friend function should accept two Distance objects.
-5. Add their feet and inches separately.
-6. Return the resul
+// Create a class Distance with two private data members:
+// - feet
+// - inches
+// Requirements:
+// 1. Create a setDistance() member function.
+// 2. Create a display() member function.
+// 3. Declare a friend function addDistance().
+// 4. Friend function should accept two Distance objects.
+// 5. Add their feet and inches separately.
+// 6. Return the result as a new object

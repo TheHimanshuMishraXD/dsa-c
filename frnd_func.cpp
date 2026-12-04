@@ -10,6 +10,7 @@ class complex{
             a = n1;
             b = n2;
            }
+           friend complex sumcomplex(complex o1 , complex o2);
            void printnumber(){
             cout<<"your number is "<<a<< " + "<<b<<"i"<<endl;
            }
@@ -23,7 +24,7 @@ complex sumcomplex(complex o1 , complex 02){
 }
 int main()
 { 
-    complex c1, c2,sum;
+    complex c1, c2,sum ;
     c1.setnumber(1,5);
     c2.setnumber(5,6);
     c1.printnumber();

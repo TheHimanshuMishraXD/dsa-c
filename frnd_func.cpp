@@ -100,6 +100,7 @@ int main()
     d1.setdiistance(5,6);
     d2.setdiistance(9,8);
     d1.display();
+    d2.display();
     
     return 0;
 }

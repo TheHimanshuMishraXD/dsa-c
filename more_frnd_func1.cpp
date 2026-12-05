@@ -24,6 +24,12 @@ class c2{
            }
 };
 
+void exchange(c1 & X , c2 & Y){
+    int temp = X.val;
+    X.val = Y.val2;
+    Y.val2 = temp; 
+}
+
 
 int main()
 {

@@ -6,7 +6,7 @@ class X {
            void setvalue(int value){
             data = value;
            }
-           friend void add(X,Y;
+           friend void add(x,y;
 };
 
 class Y{

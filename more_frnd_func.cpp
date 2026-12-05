@@ -15,6 +15,7 @@ class Y{
            void setvalue(int value){
             num = value;
            }
+           friend void add(x,y);
 };
 
 void add(X o1,Y o2){

@@ -26,8 +26,9 @@ void add(X o1,Y o2){
 int main()
 {
     X a;
-    A.SETVALUE(5);
-
-    
+    a.setvalue(5);
+    Y b;
+    b.setvalue(10);
+    add(a,b);
     return 0;
 }

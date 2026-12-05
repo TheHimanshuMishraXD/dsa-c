@@ -42,9 +42,9 @@ int main()
     oc2.indata(45);
     exchange(oc1,oc2);
 
-    cout<<"the valie of after exchanging of c1"
-    <<oc1.display()<<endl;
-    cout<<"the valie of after exchanging of c2"
+    cout<<"the valie of after exchanging of c1";
+    oc1.display()
+    cout<<"the valie of after exchanging of c2";
     oc2.display()<<endl;
     return 0;
 }

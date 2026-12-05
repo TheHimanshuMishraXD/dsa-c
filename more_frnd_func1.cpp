@@ -43,8 +43,8 @@ int main()
     exchange(oc1,oc2);
 
     cout<<"the valie of after exchanging of c1";
-    oc1.display()
+    oc1.display();
     cout<<"the valie of after exchanging of c2";
-    oc2.display()<<endl;
+    oc2.display();
     return 0;
 }

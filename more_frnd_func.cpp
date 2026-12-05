@@ -6,7 +6,7 @@ class X {
            void setvalue(int value){
             data = value;
            }
-}
+};
 
 
 int main()

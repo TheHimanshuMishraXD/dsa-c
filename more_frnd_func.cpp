@@ -16,6 +16,10 @@ class Y{
            }
 };
 
+void add(X o1,Y o2){
+    cout<<"summing datas of x and y objects gives me"
+}
+
 
 int main()
 {

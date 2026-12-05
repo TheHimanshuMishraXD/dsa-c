@@ -12,7 +12,7 @@ class Y{
     int data;
     public:
            void setvalue(int value){
-            data = value;
+            num = value;
            }
 };
 

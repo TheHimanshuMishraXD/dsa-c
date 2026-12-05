@@ -8,6 +8,14 @@ class X {
            }
 };
 
+class Y{
+    int data;
+    public:
+           void setvalue(int value){
+            data = value;
+           }
+}
+
 
 int main()
 {

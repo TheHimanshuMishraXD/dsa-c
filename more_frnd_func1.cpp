@@ -1,5 +1,6 @@
 #include<iostream>
 using namespace std;
+class c2;
 class c1{
     int val;
     public:
@@ -20,7 +21,7 @@ class c2{
            void indata(int a){
             val2 = a;
            }
-           friend void exchange(c1 & , c2 &);
+           friend void exchange(c1 & , c2 &);   
            void display(void){
             cout<<val2<<endl;
            }

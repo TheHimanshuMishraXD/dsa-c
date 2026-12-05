@@ -42,7 +42,8 @@ int main()
     oc2.indata(45);
     exchange(oc1,oc2);
 
-    cout<<"the valie of after exchanging of c1"<<oc1.display();
+    cout<<"the valie of after exchanging of c1"
+    c1.display();
     cout<<"the valie of after exchanging of c2"<<oc2.display();
     return 0;
 }

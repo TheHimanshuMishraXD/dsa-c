@@ -1,5 +1,6 @@
 #include<iostream>
 using namespace std;
+class Y;
 class X {
     int data;
     public:
@@ -29,6 +30,9 @@ int main()
     a.setvalue(5);
     Y b;
     b.setvalue(10);
+    add(a,b);       
+
+
     add(a,b);
     return 0;
 }

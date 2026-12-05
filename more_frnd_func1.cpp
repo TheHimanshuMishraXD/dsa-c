@@ -19,6 +19,9 @@ class c2{
            void indata(int a){
             val2 = a;
            }
+           void display(void){
+            cout<<val2<<endl;
+           }
 };
 
 

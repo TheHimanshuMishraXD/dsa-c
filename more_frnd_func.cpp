@@ -9,7 +9,7 @@ class X {
 };
 
 class Y{
-    int data;
+    int num;
     public:
            void setvalue(int value){
             num = value;

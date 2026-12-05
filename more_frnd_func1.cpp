@@ -20,6 +20,7 @@ class c2{
            void indata(int a){
             val2 = a;
            }
+           friend void exchange(c1 & , c2 &);
            void display(void){
             cout<<val2<<endl;
            }

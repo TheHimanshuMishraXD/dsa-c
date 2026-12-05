@@ -14,7 +14,7 @@ class Y{
            void setvalue(int value){
             data = value;
            }
-}
+};
 
 
 int main()

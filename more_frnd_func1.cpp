@@ -22,7 +22,7 @@ class c2{
             val2 = a;
            }
            friend void exchange(c1 & , c2 &);   
-           void display(void){
+           void display(){
             cout<<val2<<endl;
            }
 };

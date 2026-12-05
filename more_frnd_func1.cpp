@@ -32,7 +32,9 @@ void exchange(c1 & X , c2 & Y){
 
 
 int main()
-{
+{    int oc1,oc2;
+    c1 oc1;
+    c2 oc2;
     
     return 0;
 }

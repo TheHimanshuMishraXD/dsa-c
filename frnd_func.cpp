@@ -102,7 +102,7 @@ int main()
     d1.display();
     d2.display();
     sum = adddistance(d1,d2);
-    sum.display();
+    sum.display();          
     
     return 0;
 }

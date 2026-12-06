@@ -45,6 +45,6 @@ int main()
     cout<<"the valie of after exchanging of c1";
     oc1.display();
     cout<<"the valie of after exchanging of c2";
-    oc2.display();
+    oc2.display();      
     return 0;
 }

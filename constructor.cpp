@@ -48,9 +48,16 @@
 #include<iostream>
 using namespace std;
 class student{
+    int roll_no;
+    int age;
     public:
-       int roll_no;
-       int age;
+         student (void){
+            void display(void){
+                cout<<"this is your age "<<roll_no<<"this is your age"
+
+            }
+         }
+
 }
 
 

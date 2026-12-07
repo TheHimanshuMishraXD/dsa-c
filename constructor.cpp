@@ -33,3 +33,4 @@ int main()
 //they are automatically invoked whenever the object is creatred
 
 //don not have return type
+//it can have default arguments

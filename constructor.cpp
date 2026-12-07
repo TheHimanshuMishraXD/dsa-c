@@ -34,3 +34,4 @@ int main()
 
 //don not have return type
 //it can have default arguments
+//we cannot refered to the address

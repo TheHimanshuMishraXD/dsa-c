@@ -45,4 +45,17 @@
 // // - Constructor ke through roll_no = 101 aur age = 19 initialize karo.
 // // - Ek display() function banao jo values print kare.
 
+#include<iostream>
+using namespace std;
+class student{
+    public:
+       int roll_no;
+       int age;
+}
 
+
+int main()
+{
+    
+    return 0;
+}

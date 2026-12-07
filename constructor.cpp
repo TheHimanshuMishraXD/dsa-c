@@ -58,11 +58,18 @@ class student{
             }
          }
 
+};
+
+student :: student(void){
+    roll_no = 143;
+    age = 18;
 }
 
 
 int main()
 {
+    student s;
+    s.display();
     
     return 0;
 }

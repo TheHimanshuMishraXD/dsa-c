@@ -51,18 +51,18 @@ class student{
     int roll_no;
     int age;
     public:
-         student (void){
+         student (void);
          void display (void){
                 cout<<"this is your age "<<roll_no<<"this is your age"<<age<<endl;
 
-            }
+            
          }
 
 };
 
 student :: student(void){
     roll_no = 143;
-    age = 18;
+    age = 18;       
 }
 
 

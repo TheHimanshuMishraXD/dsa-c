@@ -24,3 +24,9 @@ int main()
     
     return 0;
 }
+
+
+
+//properties of constructor
+
+//it ahould be declared in the public section in the class

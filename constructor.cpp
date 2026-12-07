@@ -30,3 +30,4 @@ int main()
 //properties of constructor
 
 //it ahould be declared in the public section in the class
+//they are automatically invoked whenever the object is creatred

@@ -35,3 +35,12 @@ int main()
 //don not have return type
 //it can have default arguments
 //we cannot refered to the address
+
+
+// Task 1: Default Constructor (Easy)
+// Ek Student class banao.
+
+// Requirements:
+// - Two data members: roll_no and age.
+// - Constructor ke through roll_no = 101 aur age = 19 initialize karo.
+// - Ek display() function banao jo values print kare.

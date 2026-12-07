@@ -53,7 +53,7 @@ class student{
     public:
          student (void){
             void display(void){
-                cout<<"this is your age "<<roll_no<<"this is your age"
+                cout<<"this is your age "<<roll_no<<"this is your age"<<age<<endl;
 
             }
          }

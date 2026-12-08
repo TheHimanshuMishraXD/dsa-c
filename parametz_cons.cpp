@@ -78,7 +78,7 @@ class rectangle{
     int length;
     int breadth;
     public:
-           rectangle(int r , int b){
+           rectangle(int , int ){
             length = r;
             breadth = b;
            }

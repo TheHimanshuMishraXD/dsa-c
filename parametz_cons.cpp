@@ -97,7 +97,7 @@ rectangle:: rectangle(int l,int b ){
 int main()
 {
     rectangle r(4,6);
-    r.display
+    r.displayarea();
     
     return 0;
 }

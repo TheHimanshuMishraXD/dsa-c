@@ -4,7 +4,7 @@ class complex{
      int a,b;
      public:
 
-     complex(int int);
+     complex(int,int);
         void printnumber(void){
          cout<<"the number is  "<<a<<" + "<<b<<"i"<<endl;
         }

@@ -84,7 +84,7 @@ class rectangle{
            }
 
            void displayarea(){
-            cout<<"AREA:"<<(l*b)<<endl;
+            cout<<"AREA:"<<(r*b)<<endl;
            }
 }
 

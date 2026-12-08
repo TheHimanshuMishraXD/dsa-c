@@ -83,18 +83,21 @@ class rectangle{
            void displayarea(void){
             cout<<"AREA:"<<(r*b)<<endl;
            }
+           }
 };
 
 rectangle:: rectangle(int l,int b ){
     int length=l;
     int breadth=b;
 
-}
+};
 
 
 
 int main()
 {
+    rectangle r(4,6);
+    r.display
     
     return 0;
 }

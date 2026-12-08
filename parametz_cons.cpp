@@ -21,6 +21,8 @@ int main()
     a.printnumber();
 
     //explicit call
+    complex b = complex(5,7);
+    b.printnumber();
     
     return 0;
 }

@@ -88,7 +88,11 @@ class rectangle{
            }
 };
 
-rectangle:: rectangle
+rectangle:: rectangle(int l,int r){
+    int l;
+    int r;
+
+}
 
 
 

@@ -17,7 +17,7 @@ complex :: complex(int x , int y){
 
 int main()
 {
-    complex a;
+    complex a(4,6);
     a.printnumber();
     
     return 0;

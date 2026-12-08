@@ -11,8 +11,8 @@ class complex{
  };
 
 complex :: complex(int x , int y){
-    a=0;
-    b=0;
+    a=x;
+    b=y;
 }
 
 int main()

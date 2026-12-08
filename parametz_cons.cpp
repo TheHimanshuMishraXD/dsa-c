@@ -50,7 +50,7 @@ int main()
     p.displaypoint();
     
     point q(2,2);
-    q.displaypoint();
+    q.displaypoint();   
 
     
     return 0;

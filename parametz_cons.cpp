@@ -16,7 +16,7 @@ complex :: complex(int x , int y){
 }
 
 int main()
-{
+{   // implicit call
     complex a(4,6);
     a.printnumber();
     

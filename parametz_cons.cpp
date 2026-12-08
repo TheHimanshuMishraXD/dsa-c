@@ -19,6 +19,8 @@ int main()
 {   // implicit call
     complex a(4,6);
     a.printnumber();
+
+    //explicit call
     
     return 0;
 }

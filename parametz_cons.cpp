@@ -78,17 +78,16 @@ class rectangle{
     int length;
     int breadth;
     public:
-           rectangle(int , int );
-           {
+           rectangle(int, int );
            void displayarea(void){
-            cout<<"AREA:"<<(r*b)<<endl;
+            cout<<"AREA:"<<(length*breadth)<<endl;
            }
-           }
+           
 };
 
 rectangle:: rectangle(int l,int b ){
-    int length=l;
-    int breadth=b;
+    length=l;
+    breadth=b;
 
 };
 

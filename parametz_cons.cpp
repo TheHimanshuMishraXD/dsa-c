@@ -8,7 +8,9 @@ class complex{
         void printnumber(void){
          cout<<"the number is  "<<a<<" + "<<b<<"i"<<endl;
         }
- };      
+ };
+
+complex :: complex(void)
 
 int main()
 {

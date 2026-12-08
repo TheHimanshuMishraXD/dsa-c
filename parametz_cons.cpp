@@ -10,7 +10,7 @@ class complex{
         }
  };
 
-complex :: complex(void){
+complex :: complex(int x , int y){
     a=0;
     b=0;
 }

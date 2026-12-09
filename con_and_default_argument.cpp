@@ -1,17 +1,18 @@
 #include<iostream>
 using namespace std;
 class simple{
-    int data;
+    int data1;
+    int data2
     public:
           simple(int a, int b){
-            data = a;
-            data = b;
+            data1 = a;
+            data2 = b;
           }
           void printdata();
 };
 
 void simple :: printdata(){
-    cout<<"the value of data is"
+    cout<<"the value of data is"<<data
 }
 
 

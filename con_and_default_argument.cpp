@@ -2,7 +2,7 @@
 using namespace std;
 class simple{
     int data1;
-    int data2
+    int data2;
     public:
           simple(int a, int b){
             data1 = a;
@@ -12,7 +12,7 @@ class simple{
 };
 
 void simple :: printdata(){
-    cout<<"the value of data is"<<data
+    cout<<"the value of data is"<<data1<<
 }
 
 

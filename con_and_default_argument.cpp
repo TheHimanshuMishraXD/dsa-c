@@ -4,7 +4,7 @@ class simple{
     int data1;
     int data2;
     public:
-          simple(int a, int b){
+          simple(int a, int b=9){
             data1 = a;
             data2 = b;
           }
@@ -12,13 +12,13 @@ class simple{
 };
 
 void simple :: printdata(){
-    cout<<"the value of data is"<<data1<<"and"<<data2<<endl;
+    cout<<"the value of data is : \n"<<data1<<"and \n       "<<data2<<endl;    
 }
 
 
 int main()
 {
-    simple s(1,4);
+    simple s(1);
     s.printdata();
 
     

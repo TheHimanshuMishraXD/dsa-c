@@ -10,7 +10,9 @@ class simple{
           void printdata();
 };
 
-void simple :: printdata(){}
+void simple :: printdata(){
+    cout<<"the value of data is"
+}
 
 
 int main()

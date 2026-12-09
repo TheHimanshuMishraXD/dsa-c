@@ -18,7 +18,7 @@ void simple :: printdata(){
 
 int main()
 {
-    simple s(1);
+    simple s(1  );
     s.printdata();
 
     

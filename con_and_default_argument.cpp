@@ -12,7 +12,7 @@ class simple{
 };
 
 void simple :: printdata(){
-    cout<<"the value of data is"<<data1<<
+    cout<<"the value of data is"<<data1<<"and"<<data2<<endl;
 }
 
 

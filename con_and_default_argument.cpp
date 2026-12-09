@@ -10,6 +10,8 @@ class simple{
           void printdata();
 };
 
+void simple :: printdata(){}
+
 
 int main()
 {

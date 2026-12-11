@@ -73,3 +73,31 @@ int main(){
 
     return 0;
 }
+
+
+
+#include<stdio.h>
+void areaofcircle(float radius){
+    float area = 3.14 * radius * radius;
+    print("here is the area of circle %.2f",area);
+}
+
+void rectangle(float length, float breadth) {
+    float area = length * breadth;
+    printf("Area of Rectangle = %.2f\n", area);
+}
+
+void square(float side) {
+    float area = side * side;
+    printf("Area of Square = %.2f\n", area);
+}
+
+
+int main() {
+
+    circle(5);
+    rectangle(10, 5);
+    square(4);
+
+    return 0;
+}

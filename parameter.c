@@ -64,7 +64,7 @@ void information(){
     int age = 19;
     
     printf("the student name is %s: \n",name);
-    printf("the student age is %i:\n",age);
+    printf("the student age is %d:\n",age);
 };
 
 

@@ -63,13 +63,13 @@ void information(){
      char name[] = "Himanshu";
     int age = 19;
     
-    printf("the student name is: \n",name);
-    printf("the student age is :\n",age);
+    printf("the student name is %s: \n",name);
+    printf("the student age is %i:\n",age);
 };
 
 
 int main(){
-    information() ;
+    information();
 
     return 0;
 }

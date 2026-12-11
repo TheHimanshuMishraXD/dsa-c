@@ -50,4 +50,6 @@ int main() {
 
 
 
-// task -1 wap
+// task -1 wap yto print yiur basic information name age address
+
+// task 2 : - wap to make the function to find the area of circle area of rectangle area of squarwe area of square

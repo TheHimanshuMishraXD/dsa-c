@@ -1,1 +1,53 @@
 // #no return value and no parameter
+#include<stdio.h>
+using names
+
+
+#no rtn value and with parameters
+
+void function(param1,param2,param3)
+
+
+
+#include<stdi
+
+
+
+#include <stdio.h>
+
+int main() {
+    int a, b, sum;
+
+    scanf("%d", &a);
+    scanf("%d", &b);
+
+    sum = a + b;
+
+    printf("%d", sum);
+
+    return 0;
+}
+
+
+
+
+#include <stdio.h>
+
+void sum(int a, int b) {
+    int result = a + b;
+    printf("Sum = %d", result);
+}
+
+int main() {
+    int x, y;
+
+    scanf("%d %d", &x, &y);
+
+    sum(x, y);
+
+    return 0;
+}
+
+
+
+// task -1 wap

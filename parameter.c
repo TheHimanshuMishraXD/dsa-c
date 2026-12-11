@@ -68,7 +68,7 @@ void information(){
 
 
 int main(){
-    information ;
+    information() ;
 
     return 0;
 }

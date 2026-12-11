@@ -61,9 +61,14 @@
 void information(char name,int age){
     name = "Himanshu";
     age = 19;
-}
+    
+    printf("the student name is: \n",name);
+    printf("the student age is :\n",age);
+};
 
 
 int main(){
-    information();
+    information ;
+
+    return 0;
 }

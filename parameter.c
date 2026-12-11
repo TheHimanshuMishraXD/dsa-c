@@ -65,5 +65,5 @@ void information(char name,int age){
 
 
 int main(){
-    information()
+    information();
 }

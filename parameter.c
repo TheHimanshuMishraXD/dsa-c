@@ -50,6 +50,20 @@ int main() {
 
 
 
-// task -1 wap yto print yiur basic information name age address
+// task -1 wap yto print yiur basic information name age address (1 parameter)
 
-// task 2 : - wap to make the function to find the area of circle area of rectangle area of squarwe area of square
+// task 2 : - wap to make the function to find the area of circle area of rectangle area of squarwe area of square(no rtn)
+
+//wap a progream ot make the function to check the function is odd or even
+
+
+#include<stdio.h>
+void information(char name,int age){
+    name = "Himanshu";
+    age = 19;
+}
+
+
+int main(){
+    information()
+}

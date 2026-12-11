@@ -58,9 +58,9 @@
 
 
 #include<stdio.h>
-void information(char name,int age){
-    name = "Himanshu";
-    age = 19;
+void information(){
+    char name = "Himanshu";
+    int age = 19;
     
     printf("the student name is: \n",name);
     printf("the student age is :\n",age);

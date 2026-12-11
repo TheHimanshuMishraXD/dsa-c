@@ -58,8 +58,9 @@
 
 
 #include<stdio.h>
+#include<string.h>
 void information(){
-    char name = "Himanshu";
+     char name[] = "Himanshu";
     int age = 19;
     
     printf("the student name is: \n",name);

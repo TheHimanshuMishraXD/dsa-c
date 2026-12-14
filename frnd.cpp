@@ -131,3 +131,8 @@ int main() {
 
     return 0;
 }
+
+
+
+3) Employee Salary Calculation
+// A company maintains employee salary details. Create a class Employee with private data members basicSalary and bonus. Implement a friend function calculateTotalSalary() to access these members and display the total salary.

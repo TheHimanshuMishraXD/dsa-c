@@ -97,3 +97,37 @@ int main() {
 
 //2) Distance Addition
 // A navigation system stores distance in metres. Create a class Distance with a private data member meters. Write a friend function addDistance() that accepts two Distance objects and displays their total distance.
+
+
+
+#include <iostream>
+using namespace std;
+
+class Distance {
+    private:
+        int meters;
+
+    public:
+        Distance(int m) {
+            meters = m;
+        }
+
+        friend void addDistance(Distance, Distance);
+};
+
+void addDistance(Distance d1, Distance d2) {
+
+    int total = d1.meters + d2.meters;
+
+    cout << "Total Distance: " << total << " meters" << endl;
+}
+
+int main() {
+
+    Distance d1(500);
+    Distance d2(700);
+
+    addDistance(d1, d2);
+
+    return 0;
+}

@@ -93,3 +93,7 @@ int main() {
 
     return 0;
 }
+
+
+//2) Distance Addition
+// A navigation system stores distance in metres. Create a class Distance with a private data member meters. Write a friend function addDistance() that accepts two Distance objects and displays their total distance.

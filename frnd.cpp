@@ -143,9 +143,92 @@ int main() {
 
 
 
-PRACTICAL NO - 8
-CREATE TWO CLASSESS FRUITE AND BASKET ATTRIBUTE OF CLASS FRUITE AT
-1. CH(char)
-2.NUM(INTEGER)
+// PRACTICAL NO - 8
+// CREATE TWO CLASSESS FRUITE AND BASKET ATTRIBUTE OF CLASS FRUITE AT
+// 1. CH(char)
+// 2.NUM(INTEGER)
 
-METHODS OF THE CLASS BASKET ARE GETDATA AND DISPLAYDATA WRITE A CPP PROGRAM CLASS BASKET DECLARES FRUITE AS A FRIEND CLASS AND DISPLAY AND MEMBER OF FRUITE CLASS 
+// METHODS OF THE CLASS BASKET ARE GETDATA AND DISPLAYDATA WRITE A CPP PROGRAM CLASS BASKET DECLARES FRUITE AS A FRIEND CLASS AND DISPLAY AND MEMBER OF FRUITE CLASS 
+
+
+#include <iostream>
+using namespace std;
+
+class Fruite {
+    private:
+        char ch;
+        int num;
+
+    friend class Basket;
+};
+
+class Basket {
+    public:
+        void getData(Fruite &f) {
+            cout << "Enter character: ";
+            cin >> f.ch;
+
+            cout << "Enter number: ";
+            cin >> f.num;
+        }
+
+        void displayData(Fruite f) {
+            cout << "Character: " << f.ch << endl;
+            cout << "Number: " << f.num << endl;
+        }
+};
+
+int main() {
+
+    Fruite f;
+    Basket b;
+
+    b.getData(f);
+    b.displayData(f);
+
+    return 0;
+}
+
+
+
+
+
+#include <iostream>
+using namespace std;
+
+class Fruite {
+    private:
+        char ch;
+        int num;
+
+    friend class Basket;
+};
+
+class Basket {
+    private:
+        Fruite f;
+
+    public:
+        void getData() {
+            cout << "Enter character: ";
+            cin >> f.ch;
+
+            cout << "Enter number: ";
+            cin >> f.num;
+        }
+
+        void displayData() {
+            cout << "Character: " << f.ch << endl;
+            cout << "Number: " << f.num << endl;
+        }
+};
+
+int main() {
+
+    Basket b;
+
+    b.getData();
+    b.displayData();
+
+    return 0;
+}

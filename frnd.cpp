@@ -137,3 +137,15 @@ int main() {
 //3) Employee Salary Calculation
 // A company maintains employee salary details. Create a class Employee with private data members basicSalary and bonus. Implement a friend function calculateTotalSalary() to access these members and display the total salary.
 
+
+
+
+
+
+
+PRACTICAL NO - 8
+CREATE TWO CLASSESS FRUITE AND BASKET ATTRIBUTE OF CLASS FRUITE AT
+1. CH(char)
+2.NUM(INTEGER)
+
+METHODS OF THE CLASS BASKET ARE GETDATA AND DISPLAYDATA WRITE A CPP PROGRAM CLASS BASKET DECLARES FRUITE AS A FRIEND CLASS AND DISPLAY AND MEMBER OF FRUITE CLASS 

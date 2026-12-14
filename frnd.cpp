@@ -54,3 +54,42 @@
 // }
 
 
+
+
+#include <iostream>
+using namespace std;
+
+class BankAccount {
+    private:
+        int balance;
+
+    public:
+        BankAccount(int b) {
+            balance = b;
+        }
+
+        friend void compareBalance(BankAccount, BankAccount);
+};
+
+void compareBalance(BankAccount a1, BankAccount a2) {
+
+    if (a1.balance > a2.balance) {
+        cout << "Account 1 has higher balance";
+    }
+    else if (a2.balance > a1.balance) {
+        cout << "Account 2 has higher balance";
+    }
+    else {
+        cout << "Both accounts have equal balance";
+    }
+}
+
+int main() {
+
+    BankAccount acc1(50000);
+    BankAccount acc2(30000);
+
+    compareBalance(acc1, acc2);
+
+    return 0;
+}

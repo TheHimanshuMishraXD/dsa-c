@@ -31,4 +31,4 @@ int main(){
 }
 
 
-#include<iostream>
+void task (int n)

@@ -35,9 +35,10 @@ using namespace std;
 //     cout<<"the thread assign number 10";
 // }
 
-int main(){
-    thread t1(task ,10);
-    if(t1.joinable()){
+int main() {
+    thread t1(task, 10);
+
+    if(t1.joinable()) {
         t1.join();
     }
 }

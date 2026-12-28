@@ -25,5 +25,6 @@ int main(){
         t1.join();
         cout<<"the thread is conpleted"<<endl;
     thread t2(disp);
+    t2.join();
     
 }

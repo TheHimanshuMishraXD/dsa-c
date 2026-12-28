@@ -14,5 +14,5 @@
 using namespace std;
 
 void display(){
-    cout<<"worker thread"
+    cout<<"worker thread"<<endl;
 }

@@ -3,4 +3,6 @@
 
 // a cpp program starts with the main thread  that executes the main function addi. threads can be created  to perfor indipendent task
 //concurrently  . the main thread create the addition thread using thread class each thread executes its taskindependently the operating systing schedual 
-//the threads for exeutionon on avavlible cpu cores 
+//the threads for exeutionon on avavlible cpu cores
+
+//the thread share the process resources

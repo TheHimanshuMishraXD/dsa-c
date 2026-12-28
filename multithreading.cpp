@@ -37,5 +37,7 @@ void task (int n){
 
 int main(){
     thread t1(task 10);
-    if(t1.joinable)
+    if(t1.joinable){
+        t1.join()
+    }
 }

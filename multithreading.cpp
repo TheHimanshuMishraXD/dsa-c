@@ -31,7 +31,7 @@ using namespace std;
 // }
 
 
-// void task (int n){
+ void task (int n){
 //     cout<<"the thread assign number 10";
 // }
 

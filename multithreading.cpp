@@ -29,3 +29,6 @@ int main(){
     cout<<"the thread is conpleted"<<endl;
     
 }
+
+
+#include<iostream>

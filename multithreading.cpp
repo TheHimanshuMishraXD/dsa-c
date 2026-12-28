@@ -24,5 +24,6 @@ int main(){
     thread t1(display);
         t1.join();
         cout<<"the thread is conpleted"<<endl;
+    thread t2(disp)
     
 }

@@ -13,27 +13,27 @@
 #include<thread>
 using namespace std;
 
-void display(){
-    cout<<"worker thread"<<endl;
-}
-void disp(){
-    cout<<"worker mar gaya"<<endl;
-}
+// void display(){
+//     cout<<"worker thread"<<endl;
+// }
+// void disp(){
+//     cout<<"worker mar gaya"<<endl;
+// }
 
-int main(){
-    thread t1(display);
-        t1.join();
-        cout<<"the thread is conpleted"<<endl;
-    thread t2(disp);
-    t2.join();
-    cout<<"the thread is conpleted"<<endl;
+// int main(){
+//     thread t1(display);
+//         t1.join();
+//         cout<<"the thread is conpleted"<<endl;
+//     thread t2(disp);
+//     t2.join();
+//     cout<<"the thread is conpleted"<<endl;
     
-}
+// }
 
 
-void task (int n){
-    cout<<"the thread assign number 10";
-}
+// void task (int n){
+//     cout<<"the thread assign number 10";
+// }
 
 int main(){
     thread t1(task 10);

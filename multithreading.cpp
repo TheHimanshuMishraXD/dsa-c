@@ -32,7 +32,7 @@ using namespace std;
 
 
  void task (int n){
-//     cout<<"the thread assign number 10";
+cout<<"the thread assign number 10";
 // }
 
 int main() {

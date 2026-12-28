@@ -8,3 +8,11 @@
 //the thread share the process resources but maintain seperate stack        
 
 //the thread synchronaization cordinate the access to  shared resources when required
+
+#include<iostream>
+#include<thread>
+using namespace std;
+
+void display(){
+    cout<<"worker thread"
+}

@@ -16,3 +16,10 @@ using namespace std;
 void display(){
     cout<<"worker thread"<<endl;
 }
+
+int main(){
+    thread t1(display);
+        t1.join();
+        cout<<"the thread is conpleted"<<endl;
+    
+}

@@ -16,6 +16,9 @@ using namespace std;
 void display(){
     cout<<"worker thread"<<endl;
 }
+void disp(){
+    cout<<"eorker"
+}
 
 int main(){
     thread t1(display);

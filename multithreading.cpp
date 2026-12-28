@@ -1,2 +1,2 @@
 //multithreading allows the program to create multiple threads in these threads run concurrently and eexexute with the shared resource a single thread is a smanll part of a small program
-//cpp introduced standard multithreading support
+//cpp introduced standard multithreading support through the

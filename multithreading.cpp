@@ -17,7 +17,7 @@ void display(){
     cout<<"worker thread"<<endl;
 }
 void disp(){
-    cout<<"eorker"
+    cout<<"worker"
 }
 
 int main(){

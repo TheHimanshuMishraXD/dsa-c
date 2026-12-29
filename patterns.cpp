@@ -11,7 +11,7 @@ void print2(int n){
 int main()
 {
     int n;
-    print1(n);
+    print2(n);
     
     return 0;
 }

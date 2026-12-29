@@ -10,8 +10,7 @@ void print1(int n){
 }
 int main()
 {
-    int t;
-    cin>>t;
+    int n;
     for(int i = 0 ; i< n ; i++){
         int n;
         cin>>n;

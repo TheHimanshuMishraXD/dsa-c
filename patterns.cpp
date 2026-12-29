@@ -12,8 +12,8 @@ int main()
 {
     int t;
     cin>>t;
-    for(int i = 0 ; i< t ; i++){
-        cin>>t;
+    for(int i = 0 ; i< n ; i++){
+        cin>>n;
     }
     
     return 0;

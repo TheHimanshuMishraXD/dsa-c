@@ -14,7 +14,7 @@ int main()
     for(int i = 0 ; i< n ; i++){
         int n;
         cin>>n;
-        print1(n)
+        print1(n);
     }
     
     return 0;
